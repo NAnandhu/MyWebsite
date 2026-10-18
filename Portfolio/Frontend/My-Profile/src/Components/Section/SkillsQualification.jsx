@@ -1,4 +1,4 @@
-import Badge from "../badge/Badge";
+import Badge from "../Badge/Badge";
 import ReactIcon from "../../assets/Image/ReactJsIcon.png";
 import Certi1 from "../../assets/Image/Certificate1 (1).png";
 import Certi2 from "../../assets/Image/Certificate1 (2).png";
