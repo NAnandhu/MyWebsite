@@ -49,6 +49,24 @@ const SkillsQualification = () => {
             </p>
           </div>
 
+          <div className="mt-8 grid gap-4 md:grid-cols-3">
+            <div className="recruiter-card rounded-2xl p-5">
+              <p className="text-xs uppercase tracking-[0.2em] text-blue-300">Focus</p>
+              <p className="mt-3 text-xl font-semibold text-white">Full Stack</p>
+              <p className="mt-2 text-sm leading-6 text-slate-300">Frontend + backend + database thinking for complete product delivery.</p>
+            </div>
+            <div className="recruiter-card rounded-2xl p-5">
+              <p className="text-xs uppercase tracking-[0.2em] text-emerald-300">Delivery</p>
+              <p className="mt-3 text-xl font-semibold text-white">10 Projects</p>
+              <p className="mt-2 text-sm leading-6 text-slate-300">Hands-on experience building practical web applications with measurable outcomes.</p>
+            </div>
+            <div className="recruiter-card rounded-2xl p-5">
+              <p className="text-xs uppercase tracking-[0.2em] text-cyan-300">Mindset</p>
+              <p className="mt-3 text-xl font-semibold text-white">Fast Learner</p>
+              <p className="mt-2 text-sm leading-6 text-slate-300">Comfortable adapting to new stacks, tools, and product requirements quickly.</p>
+            </div>
+          </div>
+
           <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
             <div className="rounded-2xl border border-slate-800 bg-slate-900/40 p-6">
               <h4 className="text-lg font-semibold text-white">Technical Skills</h4>
@@ -58,7 +76,7 @@ const SkillsQualification = () => {
                     key={skill}
                     Value={skill}
                     Icon={skill === "React.js" ? ReactIcon : undefined}
-                    className="border-slate-700 bg-slate-950/80 transition-all duration-300 hover:border-blue-500/60 hover:bg-slate-900"
+                    className="border-slate-700 bg-slate-950/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-500/60 hover:bg-slate-900"
                   />
                 ))}
               </div>
@@ -71,7 +89,7 @@ const SkillsQualification = () => {
                   <Badge
                     key={skill}
                     Value={skill}
-                    className="border-slate-700 bg-slate-950/80 transition-all duration-300 hover:border-emerald-500/60 hover:bg-slate-900"
+                    className="border-slate-700 bg-slate-950/80 transition-all duration-300 hover:-translate-y-0.5 hover:border-emerald-500/60 hover:bg-slate-900"
                   />
                 ))}
               </div>

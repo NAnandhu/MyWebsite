@@ -1,16 +1,78 @@
-# React + Vite
+# Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern recruiter-focused portfolio built with React, Vite, and Tailwind CSS. The design emphasizes quick scanning, strong visual hierarchy, and clear presentation of skills, experience, projects, and certifications.
 
-Currently, two official plugins are available:
+## Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dark premium UI with strong contrast for readability
+- Job-recruiter-first layout that helps important details stand out quickly
+- Clear sections for hero, about, experience, projects, skills, and contact
+- Motion-based transitions and polished card layouts
+- Responsive layout for mobile, tablet, and desktop screens
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- Tailwind CSS
+- Framer Motion
+- React Icons
+- React Type Animation
 
-## Expanding the Oxlint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```text
+Frontend/My-Profile/
+├── public/
+├── src/
+│   ├── Components/
+│   │   ├── Animation/
+│   │   ├── Badge/
+│   │   ├── Cards/
+│   │   ├── Forms/
+│   │   ├── Layouts/
+│   │   ├── Modal/
+│   │   └── Section/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## Run locally
+
+```bash
+cd Frontend/My-Profile
+npm install
+npm run dev
+```
+
+## Build for production
+
+```bash
+cd Frontend/My-Profile
+npm run build
+```
+
+## Preview production build
+
+```bash
+cd Frontend/My-Profile
+npm run preview
+```
+
+## Notes
+
+This portfolio is designed to help recruiters understand your profile in under a few seconds:
+
+- a strong headline and value proposition
+- quick metrics and core stack chips
+- readable sections with clean spacing
+- consistent branding and polished cards
+
+## Author
+
+Anandhu Narayanan

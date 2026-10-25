@@ -1,8 +1,8 @@
 import { Router } from "express";
 import { createContact } from "../controllers/contactController.js";
 
-const router = Router();
+const Contactrouter = Router();
 
-router.post("/create", createContact);
+Contactrouter.post("/create", createContact);
 
-export default router;
+export default Contactrouter;
